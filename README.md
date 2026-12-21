@@ -63,7 +63,7 @@ src/
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/padmanjani-Gorrela/HireLyft.git
+   git clone https://github.com/Divya200674/HireLyft.git 
    cd HireLyft
    ```
 
@@ -110,7 +110,7 @@ This project demonstrates strong backend engineering fundamentals including:
 
 ##  Author
 
-**Padmanjani Gorrela**
+**Divya Chinthareddy**
 Backend Developer | Java | Spring Boot
 
 ---
